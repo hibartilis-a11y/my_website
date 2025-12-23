@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dysfonctionnements de l'OST</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1E88E5;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+        }
+        h1, h2 {
+            margin: 10px 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .section img {
+            max-width: 100%;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+        .exercise button {
+            background-color: #1E88E5;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .exercise button:hover {
+            background-color: #1565C0;
+        }
+        .feedback {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Le Dysfonctionnement de l'OST</h1>
+        <p>1ère Bac Économie et Gestion</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Trace écrite complète -->
+        <div class="section">
+            <h2>Trace écrite complète</h2>
+            <p>L’Organisation Scientifique du Travail (OST), développée par Taylor, visait à améliorer la productivité en utilisant la division du travail, la spécialisation et le contrôle du temps. Cependant, son application a engendré plusieurs dysfonctionnements :</p>
+            <ul>
+                <li><strong>Déshumanisation :</strong> Le salarié est considéré comme une machine exécutant des tâches répétitives.</li>
+                <li><strong>Démotivation :</strong> Absence d’initiative et manque de reconnaissance.</li>
+                <li><strong>Fatigue et stress :</strong> Rythme intense et répétition des gestes.</li>
+                <li><strong>Conflits sociaux :</strong> Grèves et revendications.</li>
+                <li><strong>Baisse de créativité :</strong> Le salarié ne participe pas à l’amélioration du travail.</li>
+                <li><strong>Turnover et absentéisme :</strong> Refus du travail contraignant et stressant.</li>
+            </ul>
+            <img src="https://images.unsplash.com/photo-1581090700227-03a0c0c85b10?auto=format&fit=crop&w=800&q=60" alt="Travail répétitif" />
+        </div>
+
+        <!-- Infographie Carte mentale -->
+        <div class="section">
+            <h2>Carte mentale (Infographie)</h2>
+            <img src="An_infographic_in_French_titled_\"Dysfonctionnement.png" alt="Carte mentale Dysfonctionnements OST" />
+        </div>
+
+        <!-- Exercice interactif -->
+        <div class="section exercise">
+            <h2>Exercice : Vrai / Faux – Justifie</h2>
+            <p>Pour chaque affirmation, cliquez sur Vrai ou Faux :</p>
+            <div>
+                <p>1. L’OST favorise la créativité des salariés.</p>
+                <button onclick="checkAnswer(this, false)">Vrai</button>
+                <button onclick="checkAnswer(this, true)">Faux</button>
+                <div class="feedback"></div>
+            </div>
+            <div>
+                <p>2. La répétition des tâches peut provoquer la fatigue.</p>
+                <button onclick="checkAnswer(this, true)">Vrai</button>
+                <button onclick="checkAnswer(this, false)">Faux</button>
+                <div class="feedback"></div>
+            </div>
+            <div>
+                <p>3. Le salarié participe à la prise de décision dans l’OST.</p>
+                <button onclick="checkAnswer(this, false)">Vrai</button>
+                <button onclick="checkAnswer(this, true)">Faux</button>
+                <div class="feedback"></div>
+            </div>
+            <div>
+                <p>4. L’OST peut provoquer des conflits sociaux.</p>
+                <button onclick="checkAnswer(this, true)">Vrai</button>
+                <button onclick="checkAnswer(this, false)">Faux</button>
+                <div class="feedback"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function checkAnswer(btn, correct) {
+            const feedback = btn.parentElement.querySelector('.feedback');
+            const choice = btn.innerText === "Vrai";
+            if(choice === correct) {
+                feedback.innerHTML = "✅ Correct !";
+                feedback.style.color = "green";
+            } else {
+                feedback.innerHTML = "❌ Incorrect. Réfléchis encore.";
+                feedback.style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>
